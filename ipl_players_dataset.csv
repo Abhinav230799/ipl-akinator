@@ -1,0 +1,205 @@
+player_name,country,role,batting_style,bowling_style,teams_played_for,total_seasons,is_indian,is_overseas,notable_fact
+MS Dhoni,India,Wicket-keeper Batsman,Right-handed,None,"Chennai Super Kings,Rising Pune Supergiant",17,Yes,No,Captain; 5 IPL titles with CSK
+Rohit Sharma,India,Batsman,Right-handed,Right-arm off-break,"Deccan Chargers,Mumbai Indians",17,Yes,No,5-time IPL champion; highest run-scorer for MI
+Virat Kohli,India,Batsman,Right-handed,Right-arm medium,"Royal Challengers Bangalore,Royal Challengers Bengaluru",17,Yes,No,Highest run-scorer in IPL history
+Suresh Raina,India,Batsman,Left-handed,Right-arm off-break,"Chennai Super Kings,Gujarat Lions",14,Yes,No,First to score 5000 IPL runs
+Dinesh Karthik,India,Wicket-keeper Batsman,Right-handed,None,"Delhi Daredevils,Kings XI Punjab,Royal Challengers Bangalore,Kolkata Knight Riders,Gujarat Lions",16,Yes,No,Finisher specialist
+Yuvraj Singh,India,All-rounder,Left-handed,Left-arm orthodox,"Kings XI Punjab,Royal Challengers Bangalore,Delhi Daredevils,Sunrisers Hyderabad,Mumbai Indians",12,Yes,No,2014 IPL winner; smashed 6 sixes in an over
+Harbhajan Singh,India,Bowler,Right-handed,Right-arm off-break,"Mumbai Indians,Chennai Super Kings,Kolkata Knight Riders",14,Yes,No,Veteran off-spinner
+Gautam Gambhir,India,Batsman,Left-handed,None,"Delhi Daredevils,Kolkata Knight Riders,Gujarat Lions",10,Yes,No,Led KKR to 2 IPL titles
+Sourav Ganguly,India,Batsman,Left-handed,Right-arm medium,"Kolkata Knight Riders,Pune Warriors",5,Yes,No,Former India captain
+Sachin Tendulkar,India,Batsman,Right-handed,Right-arm off-break,Mumbai Indians,6,Yes,No,Cricket legend; part of MI
+VVS Laxman,India,Batsman,Right-handed,Right-arm off-break,"Deccan Chargers,Kochi Tuskers Kerala",4,Yes,No,Elegant batsman
+Rahul Dravid,India,Batsman,Right-handed,Right-arm off-break,"Rajasthan Royals,Delhi Daredevils",6,Yes,No,Led RR in early seasons
+Anil Kumble,India,Bowler,Right-handed,Right-arm leg-break,"Royal Challengers Bangalore,Mumbai Indians",6,Yes,No,Legendary leg-spinner
+Zaheer Khan,India,Bowler,Right-handed,Left-arm fast-medium,"Royal Challengers Bangalore,Mumbai Indians,Delhi Daredevils",10,Yes,No,Left-arm pace legend
+Irfan Pathan,India,All-rounder,Left-handed,Left-arm fast-medium,"Kings XI Punjab,Delhi Daredevils,Sunrisers Hyderabad,Rising Pune Supergiant,Gujarat Lions",11,Yes,No,Swing bowling all-rounder
+Yusuf Pathan,India,All-rounder,Right-handed,Right-arm off-break,"Rajasthan Royals,Kolkata Knight Riders,Sunrisers Hyderabad,Mumbai Indians",12,Yes,No,Big-hitting middle-order
+Ravindra Jadeja,India,All-rounder,Left-handed,Left-arm orthodox,"Rajasthan Royals,Kochi Tuskers Kerala,Chennai Super Kings,Gujarat Lions",17,Yes,No,Best fielder in IPL history
+Ravichandran Ashwin,India,All-rounder,Right-handed,Right-arm off-break,"Chennai Super Kings,Punjab Kings,Delhi Capitals,Rajasthan Royals",16,Yes,No,Crafty off-spinner
+Jasprit Bumrah,India,Bowler,Right-handed,Right-arm fast,Mumbai Indians,12,Yes,No,World-class pacer; yorker specialist
+KL Rahul,India,Wicket-keeper Batsman,Right-handed,None,"Royal Challengers Bangalore,Sunrisers Hyderabad,Kings XI Punjab,Lucknow Super Giants",11,Yes,No,Consistent top-order batsman
+Hardik Pandya,India,All-rounder,Right-handed,Right-arm fast-medium,"Mumbai Indians,Gujarat Titans",10,Yes,No,Led GT to IPL title 2022
+Krunal Pandya,India,All-rounder,Left-handed,Left-arm orthodox,"Mumbai Indians,Lucknow Super Giants",8,Yes,No,Left-arm spinning all-rounder
+Shreyas Iyer,India,Batsman,Right-handed,Right-arm leg-break,"Delhi Capitals,Kolkata Knight Riders",10,Yes,No,Middle-order anchor
+Shikhar Dhawan,India,Batsman,Left-handed,Right-arm off-break,"Delhi Daredevils,Sunrisers Hyderabad,Punjab Kings",16,Yes,No,Most Orange Caps; consistent opener
+Murali Vijay,India,Batsman,Right-handed,Right-arm off-break,"Chennai Super Kings,Kings XI Punjab,Delhi Daredevils",11,Yes,No,Aggressive opener
+Ambati Rayudu,India,Batsman,Right-handed,Right-arm medium,"Mumbai Indians,Chennai Super Kings",13,Yes,No,Reliable middle-order bat
+Robin Uthappa,India,Wicket-keeper Batsman,Right-handed,Right-arm medium,"Royal Challengers Bangalore,Pune Warriors,Kolkata Knight Riders,Rajasthan Royals,Chennai Super Kings",15,Yes,No,Orange Cap 2014
+Ajinkya Rahane,India,Batsman,Right-handed,Right-arm off-break,"Rajasthan Royals,Delhi Daredevils,Rising Pune Supergiant,Kolkata Knight Riders,Chennai Super Kings",16,Yes,No,Elegant right-hand batsman
+Manish Pandey,India,Batsman,Right-handed,Right-arm off-break,"Royal Challengers Bangalore,Pune Warriors,Kolkata Knight Riders,Sunrisers Hyderabad,Lucknow Super Giants",15,Yes,No,First Indian to score IPL century
+Bhuvneshwar Kumar,India,Bowler,Right-handed,Right-arm fast-medium,"Pune Warriors,Sunrisers Hyderabad",12,Yes,No,Purple Cap winner; swing bowler
+Mohammed Shami,India,Bowler,Right-handed,Right-arm fast,"Kolkata Knight Riders,Delhi Daredevils,Kings XI Punjab,Punjab Kings,Gujarat Titans",12,Yes,No,Lethal pacer; helped GT win 2022
+Yuzvendra Chahal,India,Bowler,Right-handed,Right-arm leg-break,"Royal Challengers Bangalore,Rajasthan Royals",11,Yes,No,Leading IPL leg-spinner
+Kuldeep Yadav,India,Bowler,Left-handed,Left-arm chinaman,"Kolkata Knight Riders,Delhi Capitals",11,Yes,No,Chinaman bowler
+Ishan Kishan,India,Wicket-keeper Batsman,Left-handed,None,"Gujarat Lions,Mumbai Indians",9,Yes,No,Explosive left-hand opener
+Rishabh Pant,India,Wicket-keeper Batsman,Left-handed,None,"Delhi Daredevils,Delhi Capitals",8,Yes,No,Aggressive wicket-keeper batsman
+Prithvi Shaw,India,Batsman,Right-handed,Right-arm off-break,Delhi Capitals,7,Yes,No,Young aggressive opener
+Mayank Agarwal,India,Batsman,Right-handed,Right-arm off-break,"Delhi Daredevils,Kings XI Punjab,Punjab Kings,Sunrisers Hyderabad",10,Yes,No,Prolific IPL opener
+Sanju Samson,India,Wicket-keeper Batsman,Right-handed,None,"Rajasthan Royals,Delhi Daredevils",12,Yes,No,RR captain; big-hitter
+Deepak Chahar,India,All-rounder,Right-handed,Right-arm fast-medium,"Rajasthan Royals,Chennai Super Kings",8,Yes,No,Powerplay specialist bowler
+Washington Sundar,India,All-rounder,Right-handed,Right-arm off-break,"Royal Challengers Bangalore,Sunrisers Hyderabad",7,Yes,No,Economical powerplay off-spinner
+Axar Patel,India,All-rounder,Left-handed,Left-arm orthodox,"Kings XI Punjab,Delhi Daredevils,Delhi Capitals",11,Yes,No,Left-arm spinning all-rounder
+Shardul Thakur,India,All-rounder,Right-handed,Right-arm fast-medium,"Mumbai Indians,Kings XI Punjab,Chennai Super Kings,Delhi Capitals,Kolkata Knight Riders",10,Yes,No,Lower-order hitting pacer
+Nitish Rana,India,Batsman,Left-handed,Right-arm off-break,"Mumbai Indians,Delhi Daredevils,Kolkata Knight Riders",8,Yes,No,Left-hand middle-order batsman
+Devdutt Padikkal,India,Batsman,Left-handed,Right-arm off-break,"Royal Challengers Bangalore,Rajasthan Royals",5,Yes,No,Young left-hand opener
+Ruturaj Gaikwad,India,Batsman,Right-handed,None,Chennai Super Kings,6,Yes,No,Orange Cap 2021; CSK opener
+Shubman Gill,India,Batsman,Right-handed,Right-arm off-break,"Kolkata Knight Riders,Gujarat Titans",7,Yes,No,Stylish young opener
+Arshdeep Singh,India,Bowler,Left-handed,Left-arm fast-medium,Punjab Kings,6,Yes,No,Death-over specialist
+T Natarajan,India,Bowler,Right-handed,Left-arm fast-medium,"Kings XI Punjab,Sunrisers Hyderabad",7,Yes,No,Yorker specialist from Tamil Nadu
+Harshal Patel,India,Bowler,Right-handed,Right-arm fast-medium,"Royal Challengers Bangalore,Delhi Capitals,Punjab Kings",13,Yes,No,Purple Cap 2021; change-of-pace master
+Prasidh Krishna,India,Bowler,Right-handed,Right-arm fast-medium,"Kolkata Knight Riders,Rajasthan Royals",5,Yes,No,Tall fast-medium bowler
+Umesh Yadav,India,Bowler,Right-handed,Right-arm fast,"Deccan Chargers,Delhi Daredevils,Royal Challengers Bangalore,Kolkata Knight Riders",14,Yes,No,Express pace bowler
+Ishant Sharma,India,Bowler,Right-handed,Right-arm fast,"Kolkata Knight Riders,Delhi Daredevils,Rising Pune Supergiant,Sunrisers Hyderabad,Delhi Capitals",14,Yes,No,Tall right-arm pacer
+Stuart Binny,India,All-rounder,Right-handed,Right-arm medium,"Rajasthan Royals,Royal Challengers Bangalore,Mumbai Indians,Kolkata Knight Riders",8,Yes,No,Medium-pace all-rounder
+Dinesh Mongia,India,Batsman,Left-handed,Left-arm orthodox,"Kings XI Punjab,Kolkata Knight Riders",3,Yes,No,Early IPL player
+VRV Singh,India,Bowler,Right-handed,Right-arm fast,"Kings XI Punjab,Mumbai Indians",4,Yes,No,Fast bowler
+Pragyan Ojha,India,Bowler,Right-handed,Left-arm orthodox,"Deccan Chargers,Mumbai Indians,Sunrisers Hyderabad",7,Yes,No,Left-arm spinner
+R Ashwin,India,All-rounder,Right-handed,Right-arm off-break,"Chennai Super Kings,Punjab Kings,Delhi Capitals,Rajasthan Royals",16,Yes,No,Crafty spinner; batter too
+Piyush Chawla,India,Bowler,Right-handed,Right-arm leg-break,"Kings XI Punjab,Kolkata Knight Riders,Chennai Super Kings,Mumbai Indians",14,Yes,No,Leg-spin bowler
+Rohit Gupta,India,Bowler,Right-handed,Left-arm orthodox,Kings XI Punjab,1,Yes,No,Early IPL player
+Wriddhiman Saha,India,Wicket-keeper Batsman,Right-handed,None,"Kolkata Knight Riders,Chennai Super Kings,Kings XI Punjab,Rising Pune Supergiant,Sunrisers Hyderabad,Gujarat Titans",14,Yes,No,Elegant wicket-keeper
+Parthiv Patel,India,Wicket-keeper Batsman,Left-handed,None,"Mumbai Indians,Kochi Tuskers Kerala,Sunrisers Hyderabad,Royal Challengers Bangalore",11,Yes,No,Small yet effective keeper-bat
+Naman Ojha,India,Wicket-keeper Batsman,Right-handed,None,"Rajasthan Royals,Deccan Chargers,Delhi Daredevils,Sunrisers Hyderabad",8,Yes,No,Wicket-keeper batsman
+Sreenath Aravind,India,Bowler,Right-handed,Right-arm fast-medium,"Royal Challengers Bangalore,Kings XI Punjab",4,Yes,No,Karnataka pacer
+Vinay Kumar,India,Bowler,Right-handed,Right-arm fast-medium,"Royal Challengers Bangalore,Kolkata Knight Riders",7,Yes,No,Karnataka's workhorse seamer
+R Sridhar,India,Bowler,Right-handed,Right-arm off-break,Deccan Chargers,1,Yes,No,Early Deccan Chargers bowler
+Murali Kartik,India,Bowler,Right-handed,Left-arm orthodox,"Kolkata Knight Riders,Kings XI Punjab,Royal Challengers Bangalore",5,Yes,No,Left-arm spinner
+Manoj Tiwary,India,Batsman,Right-handed,Right-arm medium,"Royal Challengers Bangalore,Delhi Daredevils,Kolkata Knight Riders,Rising Pune Supergiant,Sunrisers Hyderabad",11,Yes,No,Bengali batsman
+Suryakumar Yadav,India,Batsman,Right-handed,Right-arm off-break,Mumbai Indians,13,Yes,No,360-degree batsman; MI mainstay
+Tilak Varma,India,Batsman,Left-handed,Right-arm leg-break,Mumbai Indians,3,Yes,No,Young talented left-hander
+Rinku Singh,India,Batsman,Left-handed,Right-arm off-break,Kolkata Knight Riders,6,Yes,No,5 sixes in an over finisher
+Yashasvi Jaiswal,India,Batsman,Left-handed,Right-arm off-break,Rajasthan Royals,4,Yes,No,Young attacking opener
+Rajat Patidar,India,Batsman,Right-handed,Right-arm off-break,"Royal Challengers Bangalore,Royal Challengers Bengaluru",4,Yes,No,Century in playoffs 2022
+Avesh Khan,India,Bowler,Right-handed,Right-arm fast-medium,"Delhi Capitals,Lucknow Super Giants,Rajasthan Royals",7,Yes,No,Young express pacer
+Mukesh Kumar,India,Bowler,Right-handed,Right-arm fast-medium,Delhi Capitals,2,Yes,No,Bengal pacer
+Mohit Sharma,India,Bowler,Right-handed,Right-arm fast-medium,"Chennai Super Kings,Kings XI Punjab,Gujarat Titans",7,Yes,No,Death-over bowler
+Shane Watson,Australia,All-rounder,Right-handed,Right-arm fast-medium,"Rajasthan Royals,Royal Challengers Bangalore,Chennai Super Kings",13,No,Yes,IPL 2008 champion; hard-hitting opener
+Ricky Ponting,Australia,Batsman,Right-handed,Right-arm medium,"Kolkata Knight Riders,Mumbai Indians",6,No,Yes,Legendary Australian captain in IPL
+Adam Gilchrist,Australia,Wicket-keeper Batsman,Left-handed,None,"Deccan Chargers,Kings XI Punjab",6,No,Yes,Explosive IPL opener; led DC to title 2009
+Matthew Hayden,Australia,Batsman,Left-handed,Right-arm medium,Chennai Super Kings,3,No,Yes,Aggressive opener
+Andrew Symonds,Australia,All-rounder,Right-handed,Right-arm medium,"Deccan Chargers,Mumbai Indians",4,No,Yes,Powerful hitter
+Michael Clarke,Australia,Batsman,Left-handed,Left-arm orthodox,"Mumbai Indians,Pune Warriors",5,No,Yes,Australian Test captain in IPL
+Michael Hussey,Australia,Batsman,Left-handed,Left-arm medium,"Chennai Super Kings,Delhi Daredevils",6,No,Yes,Mr Cricket; cool finisher
+Brad Hogg,Australia,Bowler,Left-handed,Left-arm chinaman,"Kolkata Knight Riders,Rajasthan Royals,Royal Challengers Bangalore,Kings XI Punjab",9,No,Yes,Senior chinaman bowler
+Mitchell Johnson,Australia,Bowler,Left-handed,Left-arm fast,"Kings XI Punjab,Mumbai Indians",4,No,Yes,Fearsome left-arm pacer
+David Warner,Australia,Batsman,Left-handed,Right-arm leg-break,"Delhi Daredevils,Sunrisers Hyderabad,Delhi Capitals",15,No,Yes,3 Orange Caps; SRH's greatest
+Steve Smith,Australia,Batsman,Right-handed,Right-arm leg-break,"Rajasthan Royals,Rising Pune Supergiant,Delhi Capitals,Punjab Kings",10,No,Yes,RR captain; world-class batsman
+Glenn Maxwell,Australia,All-rounder,Right-handed,Right-arm off-break,"Delhi Daredevils,Mumbai Indians,Kings XI Punjab,Punjab Kings,Royal Challengers Bangalore",13,No,Yes,The Big Show; 300+ off 128 balls 2023
+Pat Cummins,Australia,All-rounder,Right-handed,Right-arm fast,"Kolkata Knight Riders,Delhi Capitals,Sunrisers Hyderabad",11,No,Yes,SRH captain; expensive buy
+Mitchell Starc,Australia,Bowler,Left-handed,Left-arm fast,"Royal Challengers Bangalore,Kolkata Knight Riders",3,No,Yes,₹24.75 cr record buy 2024
+Matthew Wade,Australia,Wicket-keeper Batsman,Left-handed,None,"Kings XI Punjab,Gujarat Titans",3,No,Yes,Aggressive finisher
+Aaron Finch,Australia,Batsman,Right-handed,Right-arm medium,"Delhi Daredevils,Rajasthan Royals,Royal Challengers Bangalore,Kings XI Punjab,Mumbai Indians",12,No,Yes,Australian white-ball captain in IPL
+Marcus Stoinis,Australia,All-rounder,Right-handed,Right-arm fast-medium,"Royal Challengers Bangalore,Delhi Capitals,Lucknow Super Giants",9,No,Yes,Powerful all-rounder
+Josh Hazlewood,Australia,Bowler,Right-handed,Right-arm fast,"Chennai Super Kings,Royal Challengers Bangalore",4,No,Yes,Accurate right-arm pacer
+Tim David,Australia,Batsman,Right-handed,Right-arm off-break,Mumbai Indians,3,No,Yes,Massive hitter; Singapore-born
+Travis Head,Australia,Batsman,Left-handed,Right-arm off-break,Sunrisers Hyderabad,1,No,Yes,SRH's explosive opener 2024
+Nathan Coulter-Nile,Australia,All-rounder,Right-handed,Right-arm fast-medium,"Delhi Daredevils,Mumbai Indians,Royal Challengers Bangalore,Kolkata Knight Riders",9,No,Yes,Pace all-rounder
+Ben Cutting,Australia,All-rounder,Right-handed,Right-arm fast-medium,Sunrisers Hyderabad,3,No,Yes,Hard-hitting lower-order
+Kane Richardson,Australia,Bowler,Right-handed,Right-arm fast-medium,"Rajasthan Royals,Rising Pune Supergiant,Royal Challengers Bangalore",6,No,Yes,Australian seamer
+AB de Villiers,South Africa,Wicket-keeper Batsman,Right-handed,Right-arm medium,"Delhi Daredevils,Royal Challengers Bangalore",14,No,Yes,Mr 360; IPL legend at RCB
+Jacques Kallis,South Africa,All-rounder,Right-handed,Right-arm fast-medium,"Kolkata Knight Riders,Royal Challengers Bangalore",7,No,Yes,IPL great all-rounder
+Herschelle Gibbs,South Africa,Batsman,Right-handed,Right-arm off-break,Deccan Chargers,2,No,Yes,Dashing opener
+Makhaya Ntini,South Africa,Bowler,Right-handed,Right-arm fast,Kolkata Knight Riders,3,No,Yes,South African pacer
+Graeme Smith,South Africa,Batsman,Left-handed,Right-arm medium,Rajasthan Royals,1,No,Yes,Legendary SA captain
+Dale Steyn,South Africa,Bowler,Right-handed,Right-arm fast,"Deccan Chargers,Sunrisers Hyderabad,Royal Challengers Bangalore,Gujarat Lions",12,No,Yes,One of IPL's greatest fast bowlers
+Morne Morkel,South Africa,Bowler,Right-handed,Right-arm fast,"Delhi Daredevils,Rising Pune Supergiant,Kolkata Knight Riders",12,No,Yes,Tall accurate pacer
+Imran Tahir,South Africa,Bowler,Right-handed,Right-arm leg-break,Chennai Super Kings,3,No,Yes,Joyful leg-spinner; IPL's leading wicket-taker in a season
+Faf du Plessis,South Africa,Batsman,Right-handed,Right-arm medium,"Chennai Super Kings,Rising Pune Supergiant,Punjab Kings,Royal Challengers Bangalore",13,No,Yes,RCB captain 2022; consistent performer
+Quinton de Kock,South Africa,Wicket-keeper Batsman,Left-handed,None,"Delhi Daredevils,Mumbai Indians,Lucknow Super Giants",10,No,Yes,Destructive left-hand opener
+David Miller,South Africa,Batsman,Left-handed,Right-arm medium,"Kings XI Punjab,Royal Challengers Bangalore,Rajasthan Royals,Gujarat Titans",12,No,Yes,Killer Miller; death-over specialist
+Lungi Ngidi,South Africa,Bowler,Right-handed,Right-arm fast,Chennai Super Kings,5,No,Yes,Express pacer
+Kagiso Rabada,South Africa,Bowler,Right-handed,Right-arm fast,"Delhi Daredevils,Delhi Capitals,Punjab Kings,Gujarat Titans",8,No,Yes,Purple Cap 2020; lethal pacer
+Heinrich Klaasen,South Africa,Wicket-keeper Batsman,Right-handed,None,Sunrisers Hyderabad,5,No,Yes,Explosive finisher; SRH powerhouse
+Reeza Hendricks,South Africa,Batsman,Right-handed,Right-arm off-break,Mumbai Indians,2,No,Yes,South African batsman
+Anrich Nortje,South Africa,Bowler,Right-handed,Right-arm fast,Delhi Capitals,4,No,Yes,Fastest deliveries in IPL
+Marco Jansen,South Africa,All-rounder,Left-handed,Left-arm fast,Sunrisers Hyderabad,3,No,Yes,Tall left-arm pace all-rounder
+Aiden Markram,South Africa,All-rounder,Right-handed,Right-arm off-break,Sunrisers Hyderabad,6,No,Yes,SRH captain 2024
+Chris Gayle,West Indies,Batsman,Left-handed,Right-arm off-break,"Kolkata Knight Riders,Royal Challengers Bangalore,Pune Warriors,Kings XI Punjab",13,No,Yes,Universe Boss; most IPL sixes
+Dwayne Bravo,West Indies,All-rounder,Right-handed,Right-arm fast-medium,"Chennai Super Kings,Gujarat Lions",12,No,Yes,Most IPL wickets; Champion!
+Kieron Pollard,West Indies,All-rounder,Right-handed,Right-arm fast-medium,Mumbai Indians,13,No,Yes,MI's legendary finisher
+Darren Sammy,West Indies,All-rounder,Right-handed,Right-arm fast-medium,Sunrisers Hyderabad,4,No,Yes,WI World Cup captain at SRH
+Marlon Samuels,West Indies,All-rounder,Right-handed,Right-arm off-break,"Delhi Daredevils,Pune Warriors,Rajasthan Royals",5,No,Yes,WI all-rounder
+Ramnaresh Sarwan,West Indies,Batsman,Right-handed,Right-arm leg-break,Royal Challengers Bangalore,2,No,Yes,WI batsman
+Fidel Edwards,West Indies,Bowler,Right-handed,Right-arm fast,"Deccan Chargers,Rajasthan Royals",3,No,Yes,Slingy fast bowler
+Lendl Simmons,West Indies,Batsman,Right-handed,Right-arm medium,"Mumbai Indians,Kings XI Punjab,Rising Pune Supergiant",7,No,Yes,Power-hitting opener
+Sunil Narine,West Indies,All-rounder,Right-handed,Right-arm off-break,Kolkata Knight Riders,13,No,Yes,Mystery spinner turned dangerous opener
+Andre Russell,West Indies,All-rounder,Right-handed,Right-arm fast-medium,"Delhi Daredevils,Kolkata Knight Riders",13,No,Yes,Explosive finisher; 11 sixes in an innings
+Jason Holder,West Indies,All-rounder,Right-handed,Right-arm fast-medium,"Sunrisers Hyderabad,Kolkata Knight Riders,Rajasthan Royals,Lucknow Super Giants",10,No,Yes,Tall WI all-rounder
+Evin Lewis,West Indies,Batsman,Left-handed,Right-arm off-break,"Mumbai Indians,Rajasthan Royals",5,No,Yes,Hard-hitting left-hand opener
+Carlos Brathwaite,West Indies,All-rounder,Right-handed,Right-arm fast-medium,"Delhi Daredevils,Kolkata Knight Riders,Sunrisers Hyderabad",8,No,Yes,4 sixes in WT20 final
+Shimron Hetmyer,West Indies,Batsman,Left-handed,Right-arm off-break,"Delhi Capitals,Rajasthan Royals",6,No,Yes,Left-hand power hitter
+Nicholas Pooran,West Indies,Wicket-keeper Batsman,Left-handed,None,"Kings XI Punjab,Punjab Kings,Sunrisers Hyderabad,Lucknow Super Giants",6,No,Yes,Explosive left-hand keeper-batsman
+Rovman Powell,West Indies,Batsman,Right-handed,Right-arm medium,"Delhi Capitals,Rajasthan Royals",4,No,Yes,Big-hitting batsman
+Odean Smith,West Indies,All-rounder,Right-handed,Right-arm fast,Punjab Kings,1,No,Yes,Tall pace all-rounder
+Jerome Taylor,West Indies,Bowler,Right-handed,Right-arm fast,"Kings XI Punjab,Kolkata Knight Riders,Mumbai Indians",6,No,Yes,WI pacer
+Brendon McCullum,New Zealand,Wicket-keeper Batsman,Right-handed,None,"Kolkata Knight Riders,Rajasthan Royals,Kochi Tuskers Kerala,Chennai Super Kings",7,No,Yes,KKR's first big hit; 158 in IPL 1
+Scott Styris,New Zealand,All-rounder,Right-handed,Right-arm fast-medium,"Deccan Chargers,Delhi Daredevils,Mumbai Indians",4,No,Yes,NZ all-rounder
+Jacob Oram,New Zealand,All-rounder,Right-handed,Right-arm fast-medium,"Chennai Super Kings,Kings XI Punjab",4,No,Yes,Tall NZ all-rounder
+Ross Taylor,New Zealand,Batsman,Right-handed,Right-arm off-break,"Rajasthan Royals,Delhi Daredevils",6,No,Yes,NZ batting legend in IPL
+Kyle Mills,New Zealand,Bowler,Right-handed,Right-arm fast-medium,Kolkata Knight Riders,3,No,Yes,NZ seamer
+Tim Southee,New Zealand,Bowler,Right-handed,Right-arm fast-medium,"Rajasthan Royals,Mumbai Indians,Kings XI Punjab",6,No,Yes,Swing bowler
+Trent Boult,New Zealand,Bowler,Left-handed,Left-arm fast-medium,"Delhi Daredevils,Mumbai Indians,Rajasthan Royals",12,No,Yes,Death-over specialist; swing king
+Kane Williamson,New Zealand,Batsman,Right-handed,Right-arm off-break,"Sunrisers Hyderabad,Gujarat Titans",9,No,Yes,SRH captain 2018; classy batsman
+Martin Guptill,New Zealand,Batsman,Right-handed,Right-arm off-break,"Deccan Chargers,Kings XI Punjab,Sunrisers Hyderabad,Gujarat Lions",7,No,Yes,Aggressive NZ opener
+Mitchell McClenaghan,New Zealand,Bowler,Left-handed,Left-arm fast,"Mumbai Indians,Kings XI Punjab",5,No,Yes,Left-arm swing bowler
+Lockie Ferguson,New Zealand,Bowler,Right-handed,Right-arm fast,"Kolkata Knight Riders,Gujarat Titans",6,No,Yes,Express pacer
+Daryl Mitchell,New Zealand,All-rounder,Right-handed,Right-arm medium,Chennai Super Kings,2,No,Yes,NZ batting all-rounder
+Devon Conway,New Zealand,Wicket-keeper Batsman,Left-handed,None,Chennai Super Kings,4,No,Yes,Consistent left-hand opener for CSK
+Kumar Sangakkara,Sri Lanka,Wicket-keeper Batsman,Left-handed,None,"Deccan Chargers,Kings XI Punjab",4,No,Yes,Legendary keeper-bat
+Mahela Jayawardene,Sri Lanka,Batsman,Right-handed,Right-arm off-break,"Delhi Daredevils,Kochi Tuskers Kerala,Mumbai Indians",7,No,Yes,Elegant SL batsman
+Muttiah Muralitharan,Sri Lanka,Bowler,Right-handed,Right-arm off-break,"Royal Challengers Bangalore,Kochi Tuskers Kerala,Chennai Super Kings",4,No,Yes,World's greatest wicket-taker in IPL
+Lasith Malinga,Sri Lanka,Bowler,Right-handed,Right-arm fast,Mumbai Indians,12,No,Yes,Most wickets for MI; yorker king
+Sanath Jayasuriya,Sri Lanka,All-rounder,Left-handed,Left-arm orthodox,Mumbai Indians,3,No,Yes,SL legend in early IPL
+Tillakaratne Dilshan,Sri Lanka,All-rounder,Right-handed,Right-arm off-break,"Delhi Daredevils,Royal Challengers Bangalore",5,No,Yes,Dilscoop inventor
+Chamara Silva,Sri Lanka,Batsman,Left-handed,Right-arm off-break,"Rajasthan Royals,Kings XI Punjab",3,No,Yes,SL batsman
+Nuwan Kulasekara,Sri Lanka,Bowler,Right-handed,Right-arm fast-medium,"Royal Challengers Bangalore,Sunrisers Hyderabad",7,No,Yes,SL seamer
+Angelo Mathews,Sri Lanka,All-rounder,Right-handed,Right-arm fast-medium,"Delhi Daredevils,Pune Warriors,Kolkata Knight Riders",7,No,Yes,SL captain and all-rounder
+Thisara Perera,Sri Lanka,All-rounder,Right-handed,Right-arm fast-medium,"Mumbai Indians,Kings XI Punjab,Sunrisers Hyderabad",5,No,Yes,Big-hitting SL all-rounder
+Kusal Perera,Sri Lanka,Wicket-keeper Batsman,Left-handed,None,"Mumbai Indians,Kings XI Punjab",3,No,Yes,Aggressive SL opener
+Dhananjaya de Silva,Sri Lanka,All-rounder,Right-handed,Right-arm off-break,Royal Challengers Bangalore,3,No,Yes,SL batting all-rounder
+Maheesh Theekshana,Sri Lanka,Bowler,Right-handed,Right-arm off-break,Chennai Super Kings,3,No,Yes,Mystery SL off-spinner
+Andrew Flintoff,England,All-rounder,Right-handed,Right-arm fast-medium,Chennai Super Kings,3,No,Yes,England legend Freddie
+Kevin Pietersen,England,Batsman,Right-handed,Right-arm off-break,"Deccan Chargers,Delhi Daredevils,Royal Challengers Bangalore,Sunrisers Hyderabad",6,No,Yes,Flamboyant England bat
+Paul Collingwood,England,All-rounder,Right-handed,Right-arm medium,Delhi Daredevils,3,No,Yes,England World Cup captain
+Stuart Broad,England,Bowler,Right-handed,Right-arm fast-medium,"Kings XI Punjab,Rajasthan Royals",6,No,Yes,England seamer
+Eoin Morgan,England,Batsman,Left-handed,Right-arm medium,"Kolkata Knight Riders,Delhi Daredevils,Royal Challengers Bangalore,Sunrisers Hyderabad,Kings XI Punjab",12,No,Yes,England's WC-winning captain
+Jos Buttler,England,Wicket-keeper Batsman,Right-handed,None,"Mumbai Indians,Rajasthan Royals",9,No,Yes,Orange Cap 2022; 100s in every win
+Ben Stokes,England,All-rounder,Left-handed,Right-arm fast-medium,"Rajasthan Royals,Rising Pune Supergiant,Chennai Super Kings",5,No,Yes,Record ₹14.5 cr buy in 2017
+Sam Curran,England,All-rounder,Left-handed,Left-arm fast-medium,"Chennai Super Kings,Punjab Kings",6,No,Yes,Record ₹18.5 cr buy in 2023
+Jonny Bairstow,England,Wicket-keeper Batsman,Right-handed,None,"Sunrisers Hyderabad,Punjab Kings",5,No,Yes,Aggressive England keeper-bat
+Jason Roy,England,Batsman,Right-handed,Right-arm medium,"Delhi Daredevils,Gujarat Lions,Sunrisers Hyderabad",7,No,Yes,Aggressive opener
+Liam Livingstone,England,All-rounder,Right-handed,Right-arm leg-break,"Rajasthan Royals,Kings XI Punjab,Punjab Kings",5,No,Yes,Power-hitting all-rounder
+Dawid Malan,England,Batsman,Left-handed,Right-arm leg-break,Punjab Kings,2,No,Yes,Top T20 batsman
+Chris Woakes,England,All-rounder,Right-handed,Right-arm fast-medium,"Kolkata Knight Riders,Delhi Daredevils,Royal Challengers Bangalore",5,No,Yes,England swing all-rounder
+Tom Curran,England,Bowler,Right-handed,Right-arm fast-medium,"Rajasthan Royals,Delhi Capitals,Kolkata Knight Riders",4,No,Yes,England death-over bowler
+Reece Topley,England,Bowler,Left-handed,Left-arm fast-medium,Royal Challengers Bangalore,2,No,Yes,Tall England left-arm pacer
+Will Jacks,England,All-rounder,Right-handed,Right-arm off-break,Royal Challengers Bengaluru,1,No,Yes,Young England all-rounder
+Mark Wood,England,Bowler,Right-handed,Right-arm fast,Lucknow Super Giants,2,No,Yes,Express pacer
+Harry Brook,England,Batsman,Right-handed,Right-arm off-break,Sunrisers Hyderabad,3,No,Yes,Young England prodigy
+Shoaib Akhtar,Pakistan,Bowler,Right-handed,Right-arm fast,Kolkata Knight Riders,1,No,Yes,Rawalpindi Express in IPL 1
+Shahid Afridi,Pakistan,All-rounder,Right-handed,Right-arm leg-break,Deccan Chargers,1,No,Yes,Lala in IPL 1
+Sohail Tanvir,Pakistan,All-rounder,Right-handed,Left-arm fast-medium,"Rajasthan Royals,Punjab Kings",2,No,Yes,Purple Cap IPL 2008
+Umar Gul,Pakistan,Bowler,Right-handed,Right-arm fast-medium,Kolkata Knight Riders,3,No,Yes,Pakistan pacer
+Mohammad Hafeez,Pakistan,All-rounder,Right-handed,Right-arm off-break,"Kings XI Punjab,Lahore,Punjab Kings",3,No,Yes,The Professor
+Rashid Khan,Afghanistan,Bowler,Right-handed,Right-arm leg-break,"Sunrisers Hyderabad,Gujarat Titans",8,No,Yes,Best T20 spinner; GT captain
+Mohammad Nabi,Afghanistan,All-rounder,Right-handed,Right-arm off-break,"Sunrisers Hyderabad,Kolkata Knight Riders",5,No,Yes,Afghan all-rounder
+Mujeeb Ur Rahman,Afghanistan,Bowler,Right-handed,Right-arm off-break,"Kings XI Punjab,Mumbai Indians,Punjab Kings",7,No,Yes,Mystery spinner
+Azmatullah Omarzai,Afghanistan,All-rounder,Right-handed,Right-arm fast-medium,Gujarat Titans,2,No,Yes,Afghan pace all-rounder
+Noor Ahmad,Afghanistan,Bowler,Right-handed,Left-arm chinaman,Gujarat Titans,1,No,Yes,Young Afghan chinaman bowler
+Kevin O'Brien,Ireland,All-rounder,Right-handed,Right-arm fast-medium,Rajasthan Royals,2,No,Yes,Ireland's big-hitting all-rounder
+Mushfiqur Rahim,Bangladesh,Wicket-keeper Batsman,Right-handed,None,Kolkata Knight Riders,1,No,Yes,Bangladesh keeper-bat
+Shakib Al Hasan,Bangladesh,All-rounder,Left-handed,Left-arm orthodox,"Kolkata Knight Riders,Sunrisers Hyderabad",8,No,Yes,World's best all-rounder in IPL
+Andy Flower,Zimbabwe,Wicket-keeper Batsman,Left-handed,None,Rajasthan Royals,3,No,Yes,Zimbabwe legend in IPL
+Tatenda Taibu,Zimbabwe,Wicket-keeper Batsman,Right-handed,None,Kings XI Punjab,1,No,Yes,Zimbabwe keeper in IPL 1
+Corey Anderson,New Zealand,All-rounder,Left-handed,Right-arm fast-medium,"Mumbai Indians,Delhi Daredevils,Royal Challengers Bangalore",7,No,Yes,Big-hitting NZ all-rounder
+Finn Allen,New Zealand,Batsman,Right-handed,Right-arm off-break,Royal Challengers Bengaluru,2,No,Yes,Explosive NZ opener
+KS Bharat,India,Wicket-keeper Batsman,Right-handed,None,"Sunrisers Hyderabad,Delhi Capitals,Royal Challengers Bengaluru",8,Yes,No,Backup keeper
+Yash Dayal,India,Bowler,Right-handed,Left-arm fast-medium,"Gujarat Titans,Royal Challengers Bengaluru",3,Yes,No,Young left-arm pacer
+Naveen-ul-Haq,Afghanistan,Bowler,Right-handed,Right-arm fast,Lucknow Super Giants,2,No,Yes,Afghan express pacer
+Alzarri Joseph,West Indies,Bowler,Right-handed,Right-arm fast,"Mumbai Indians,Gujarat Titans,Royal Challengers Bengaluru",6,No,Yes,Fastest 5-wkt haul on debut
+Obed McCoy,West Indies,Bowler,Left-handed,Left-arm fast-medium,Rajasthan Royals,2,No,Yes,Left-arm pace from St Vincent
+Kyle Mayers,West Indies,All-rounder,Left-handed,Right-arm fast-medium,Lucknow Super Giants,3,No,Yes,WI hard-hitting all-rounder
+Phil Salt,England,Wicket-keeper Batsman,Right-handed,None,Kolkata Knight Riders,1,No,Yes,England explosive opener
+Spencer Johnson,Australia,Bowler,Left-handed,Left-arm fast,Gujarat Titans,1,No,Yes,Australian left-arm pacer
+Jake Fraser-McGurk,Australia,Batsman,Right-handed,Right-arm off-break,Delhi Capitals,1,No,Yes,Young Aussie power hitter
